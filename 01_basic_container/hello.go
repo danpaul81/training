@@ -6,7 +6,7 @@ import (
 
 func main() {
 	
-	fmt.Println("Hello World")    
+	fmt.Println("Hello World 2")    
 
 	b, err := os.ReadFile("greeting.txt")
 	if err != nil {
